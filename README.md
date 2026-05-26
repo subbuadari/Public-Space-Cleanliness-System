@@ -52,5 +52,9 @@ To run this application locally, you will need two terminal windows.
 2. You can serve the static files using any local server such as VS Code's Live Server or the `serve` npm package.
 3. Make sure the frontend points its API calls to `http://localhost:3000` (Configure `NEXT_PUBLIC_API_URL` or equivalent if running in a build environment).
 
+## 👥 Contributors
+
+- [@subbuadari](https://github.com/subbuadari) - Creator & Lead Developer
+
 ---
 *For full production deployment instructions, please read `deployment_guide.md`.*
